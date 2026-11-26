@@ -1,0 +1,66 @@
+# .NET build, publish and package output
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+artifacts/
+*.nupkg
+*.snupkg
+
+# IDE caches and per-user settings
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Temporary files, logs and test output
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+*.dmp
+TestResults/
+coverage/
+coverage*.xml
+coverage*.json
+*.coverage
+*.coveragexml
+*.trx
+
+# Local settings and secrets. Shared appsettings and examples stay visible.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+.envrc
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.Secrets.json
+secrets.json
+*.pubxml.user
+
+# Local certificates and private keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.snk
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Internal study reports
+/Agent/
